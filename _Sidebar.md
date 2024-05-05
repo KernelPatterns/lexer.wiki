@@ -19,7 +19,7 @@
 0. [[Exchange Entrypoint (spin 9)|27|]]
 0. [[The Mapping Order (spin 10)|28|]]
 0. [[Magnitude Order (spin 11)|29|]]
-0. [[Exponentiation Zones (30-36)|36|]]
+0. [[Exponentiation Zones (30-36)|30|]]
 0. [[Electrodynamics (maps)|31|]]
 0. [[Quantum Gravity (feed)|32|]]
 0. [[Chromodynamics (lexer)|33|]]
